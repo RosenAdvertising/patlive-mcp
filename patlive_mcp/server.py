@@ -89,7 +89,7 @@ mcp = SafeServer(
     description="Read and update PATLive answering-service records.",
     instructions=f"""PATLive lets intake staff review calls, voicemail and account details, mark
 calls New or Reviewed, and update availability across mailboxes. It cannot
-place calls or reset credentials. Only send a write when the
+place calls or change credentials. Only send a write when the
 confirm parameter is true and the user has approved the change. A page or a capped
 lookup may be partial.
 
