@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<evaluation>
+  <qa_pair>
+    <question>How many new calls does the count endpoint report for box-1? Return a number.</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many reviewed calls are recorded for box-1? Return a number.</question>
+    <answer>5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the combined new and reviewed snapshot for box-1?</question>
+    <answer>7</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the instance ID of the Intake mailbox?</question>
+    <answer>box-1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>With the mailbox limit set to one, give coverage and visible count separated by a space.</question>
+    <answer>partial 1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What status ID corresponds to Available?</question>
+    <answer>free</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the signed-in user’s current availability? Use unknown if unset.</question>
+    <answer>unknown</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which recording ID belongs to call-1?</question>
+    <answer>vm-1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How large is recording vm-1 in bytes?</question>
+    <answer>12</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Follow the pages of the Archive mailbox at limit 100. What is the ID of the last call?</question>
+    <answer>call-201</answer>
+  </qa_pair>
+</evaluation>

@@ -1,0 +1,11 @@
+name: CI
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+permissions:
+  contents: read
+jobs:
+  ci:
+    uses: RosenAdvertising/oss-workflows/.github/workflows/ci.yml@81f0631fe0a553dc015e31ee7cb8cdd758c7ac46 # v4.3
